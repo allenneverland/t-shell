@@ -22,7 +22,7 @@ jobs:
 
       - name: Lint workflow files
         # Keep this gate strict: actionlint + shellcheck findings should block merges.
-        uses: rhysd/actionlint@393031adb9afb225ee52ae2ccd7a5af5525e03e8 # v1.7.11
+        uses: rhysd/actionlint@914e7df21a07ef503a81201c76d2b11c789d3fca # v1.7.12
 
   deprecated-actions-policy:
     runs-on: ubuntu-latest
